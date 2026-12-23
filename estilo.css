@@ -22,6 +22,7 @@ h1 span{display:block}
 /* cámara */
 #vista{position:fixed;inset:0;overflow:hidden;background:var(--negro);visibility:hidden}.camara #vista{visibility:visible}.camara #inicio{display:none}
 #guia{position:fixed;inset:0;z-index:5;display:grid;place-content:center;justify-items:center;gap:1.3rem;pointer-events:none}
+#previa{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover}.cargando .mira{visibility:hidden}
 .mira{--s:3.4rem;width:min(56vw,15rem);aspect-ratio:1;border:.5rem solid var(--lima);border-radius:1.3rem;-webkit-mask:conic-gradient(at var(--s) var(--s),#0000 75%,#000 0) 0 0/calc(100% - var(--s)) calc(100% - var(--s));mask:conic-gradient(at var(--s) var(--s),#0000 75%,#000 0) 0 0/calc(100% - var(--s)) calc(100% - var(--s))}
 #guia p{margin:0;padding:.65rem 1.1rem;border-radius:.8rem;background:var(--lima);color:var(--negro);font-size:1.1rem}
 #musica,#salir{position:fixed;z-index:8;top:calc(.9rem + env(safe-area-inset-top));min-height:2.9rem;padding:.4rem 1rem;border:0;border-radius:.9rem;background:var(--negro);color:var(--lima);cursor:pointer;display:flex;align-items:center;gap:.5rem}
