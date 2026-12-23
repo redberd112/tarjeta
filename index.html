@@ -4,32 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Martín Molina, diseñador multimedia</title>
-<meta name="description" content="Escanea la tarjeta y Martín sale a bailar. Escríbele por WhatsApp o síguelo en Instagram.">
+<meta name="description" content="Escanea el QR de la tarjeta.">
 <meta name="theme-color" content="#C6FF33">
 <link rel="icon" href="icono.png" type="image/png">
 <link rel="preload" href="dela.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v=b4a3d976">
 </head>
 <body>
 <main id="inicio">
   <h1 aria-label="Martín Molina"><span>Martín</span><span>Molina</span></h1>
-  <img id="yo" src="yo.webp" alt="" width="542" height="900">
-  <div id="escenario" role="img" aria-label="Personaje 3D de Martín bailando entre los íconos de WhatsApp e Instagram"></div>
-  <section class="piso">
-    <p class="cargo">Diseñador multimedia</p>
-    <button id="abrir" type="button">Sácame de la tarjeta</button>
-    <p class="ayuda">Se abre la cámara: apunta al frente de la tarjeta.</p>
-    <nav><a id="ir-whatsapp" target="_blank" rel="noopener">WhatsApp</a><a id="ir-instagram" target="_blank" rel="noopener">Instagram</a></nav>
-  </section>
+  <div id="silueta" aria-hidden="true"></div>
+  <div class="piso"><button id="abrir" type="button">Escanear QR</button></div>
 </main>
 <div id="vista"></div>
-<div id="guia" hidden><div class="marco"><img src="tarjeta.jpg" alt=""></div><p id="guia-texto" role="status">Preparando la cámara…</p></div>
+<div id="guia" hidden><div class="mira"></div><p id="guia-texto" role="status">Apunta al QR</p></div>
 <button id="salir" type="button" hidden>Cerrar cámara</button>
-<button id="musica" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5 20 2v13.2a3.4 3.4 0 1 1-2.6-3.3V6.9l-5.8 1.3v9a3.4 3.4 0 1 1-2.6-3.3z"/><path class="no" d="M3 3l18 18"/></svg><span>Poner música</span></button>
+<button id="musica" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5 20 2v13.2a3.4 3.4 0 1 1-2.6-3.3V6.9l-5.8 1.3v9a3.4 3.4 0 1 1-2.6-3.3z"/><path class="no" d="M3 3l18 18"/></svg><span>Poner música</span></button>
 <div id="aviso" role="alert" hidden><h2></h2><p></p><button type="button">Intentar de nuevo</button><a href="./?inicio">Volver al inicio</a></div>
 <p id="toast" role="status" hidden></p>
 <aside id="ajustes" hidden></aside>
-<noscript>Activa JavaScript para ver al personaje. También puedes escribirme a wa.me/593983386960 o seguirme en instagram.com/mmolinaenriquez</noscript>
-<script type="module" src="app.js"></script>
+<noscript>Activa JavaScript para escanear la tarjeta.</noscript>
+<script type="module" src="app.js?v=243e2e63"></script>
 </body>
 </html>
