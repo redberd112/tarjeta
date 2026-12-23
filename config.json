@@ -1,0 +1,19 @@
+{
+  "nombre": "Martín Molina",
+  "cargo": "Diseñador multimedia",
+  "contacto": {
+    "whatsapp": "593983386960",
+    "mensaje": "¡Hola, Martín! Escaneé tu tarjeta y me gustaría más información sobre tu trabajo.",
+    "instagram": "mmolinaenriquez"
+  },
+  "musica": { "archivo": "baile.mp3", "bpm": 110, "tiempos": 64, "margen": 0.5, "volumen": 0.55 },
+  "escena": { "escala": 1, "inclinacion": 0, "posicion": [0, 0, 0], "dibujo": 2.43 },
+  "piezas": {
+    "avatar": { "pos": [0, -0.2, 0], "rot": [-10, 0, 0], "esc": 0.92 },
+    "whatsapp": { "pos": [-3.15, -0.4, 0], "rot": [-16, 0, 8], "esc": 1.05 },
+    "instagram": { "pos": [3.15, -0.4, 0], "rot": [-16, 0, -8], "esc": 1.05 },
+    "nombre": { "pos": [0, -2.45, 0], "rot": [-14, 0, 0], "esc": 1 },
+    "escribeme": { "pos": [-3.3, 0.45, 3.25], "rot": [-10, 0, 10], "esc": 1 },
+    "sigueme": { "pos": [3.3, 0.45, 3.25], "rot": [-10, 0, -10], "esc": 1 }
+  }
+}
